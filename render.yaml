@@ -1,0 +1,9 @@
+# Render Blueprint: Render reads this file when you create a "Blueprint" service
+services:
+  - type: web
+    name: product-management-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: commit
